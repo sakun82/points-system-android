@@ -1,9 +1,0 @@
-cd C:/Users/Administrator/WorkBuddy/2026-06-11-16-03-29/points-system/android-app
-
-git init
-git add .
-git commit -m "积分兑换系统 Android 客户端"
-
-git remote add origin https://github.com/sakun82/points-system-android.git
-git branch -M main
-git push -u origin main
